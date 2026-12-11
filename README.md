@@ -33,3 +33,7 @@ Results from seed 7, 48 requests and a top ten, with LightGBM 4.7.0:
 On the first request, item 257 makes the learned top ten. It is new, so its historical CTR is the same prior as every other unseen item. The learned model can use its topic match and quality feature. Inspect `first_request_top_ids` in the JSON output or change the seed to compare another feed.
 
 These results characterize this simulator: relevance is driven by topic and quality, both available to the learned ranker. Production lift needs independent traffic and outcomes. Timing varies by hardware. This repository implements the replay from scratch and generates all inputs locally.
+
+## About Astravenia
+
+This project is maintained in the [Astravenia GitHub organization](https://github.com/Astravenia). Learn more about Astravenia's AI education and open collaboration at [astravenia.com](https://astravenia.com/).
